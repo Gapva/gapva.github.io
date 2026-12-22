@@ -1,0 +1,36 @@
+baseURL = 'https://laithhijazi.com'
+languageCode = 'en-us'
+title = "laith hijazi"
+theme = "nojs"
+capitalizeListTitles = false
+
+[menus]
+    [[menus.main]]
+        name = 'home'
+        pageRef = '/'
+        weight = 1
+
+    [[menus.main]]
+        name = 'posts'
+        pageRef = '/posts'
+        weight = 2
+
+    [[menus.main]]
+        name = 'tags'
+        pageRef = '/tags'
+        weight = 3
+
+[markup]
+    [markup.highlight]
+        noClasses = false
+
+    [markup.goldmark]
+        [markup.goldmark.extensions]
+            [markup.goldmark.extensions.passthrough]
+                enable = true
+                [markup.goldmark.extensions.passthrough.delimiters]
+                    block = [['\[', '\]'], ['$$', '$$']]
+                    inline = [['\(', '\)'], ['$', '$']]
+
+        [markup.goldmark.renderer]
+            unsafe = true
