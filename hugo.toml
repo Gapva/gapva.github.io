@@ -1,5 +1,5 @@
 baseURL = 'https://laithhijazi.com'
-languageCode = 'en-us'
+locale = 'en-us'
 title = "laith hijazi"
 theme = "nojs"
 capitalizeListTitles = false
