@@ -6,7 +6,7 @@
       <time datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
     {{- end }}
     {{- if and .Date .Params.tags }}
-      &hyphen;
+      <span> &hyphen; </span>
     {{- end }}
     {{- with .Params.tags }}
       <ul class="tags">
