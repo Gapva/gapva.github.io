@@ -33,4 +33,4 @@ aside from my real name, i've gone by a couple names on the internet that you ma
 
 
 <center>
-<img src="https://u.pone.rs/nvybjoqj.webp" style="width: 256px;">
+<img src="/images/novelle-wave.webp" style="width: 256px;">
