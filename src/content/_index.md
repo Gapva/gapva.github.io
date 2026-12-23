@@ -32,5 +32,5 @@ aside from my real name, i've gone by a couple names on the internet that you ma
 | worst language ever created but with memory safety | `Rust` |
 
 
-<center>
+<center><br>
 <img src="/images/novelle-wave.webp" style="width: 256px;">
