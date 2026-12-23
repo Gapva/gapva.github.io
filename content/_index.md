@@ -26,7 +26,7 @@ aside from my real name, i've gone by a couple names on the internet that you ma
 | - | - |
 | the GOATs | `C`, `D`, `C3`, `Odin`, `Nim` |
 | awesome | `Zig`, `Crystal` |
-| mid | `C++`, `GDScript`, `Kotlin` |
+| mid | `C++`, `GDScript`, `Kotlin`, `Go` |
 | bad | `C#`, `TypeScript`, `Java`, `Python` |
 | worst language ever created | `JavaScript` |
 | worst language ever created but with memory safety | `Rust` |
