@@ -36,8 +36,8 @@ int main {
 }
 ```
 
-inline <span class="spoiler">spoiler text</span>
+inline <span class="spoiler">spoiler text</span> (hover to reveal)
 
-inline <span class="shaky">shaky text</span>
+inline <span class="shaky">shaky text</span> (hover to stop)
 
-inline emojis <img class="emoji" src="https://fluxerusercontent.com/emojis/1563318511034433536.webp"> (you can also hover to enlarge)
+inline emojis <img class="emoji" src="https://fluxerusercontent.com/emojis/1563318511034433536.webp"> (hover to enlarge)
