@@ -3,12 +3,12 @@ title = 'home'
 +++
 
 
-## hi
+## hi <img class="emoji" src="https://fluxerusercontent.com/emojis/1431008238088552998.webp?animated=true">
 
 i'm laith; a software developer, game designer, musician, motion graphic artist, 3D modeler, and [OSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)-supporter
 
 
-## you may know me
+## you may know me <img class="emoji" src="https://fluxerusercontent.com/emojis/1584354391006126083.webp?animated=true">
 
 | project | role |
 | - | - |
@@ -20,7 +20,7 @@ i'm laith; a software developer, game designer, musician, motion graphic artist,
 aside from my real name, i've gone by a couple names on the internet that you may recognize, such as *pyrule* and *miiplaza*
 
 
-## let's rank some programming languages
+## let's rank some programming languages <img class="emoji" src="https://fluxerusercontent.com/emojis/1554242165327007754.webp">
 
 | tier | language(s) |
 | - | - |

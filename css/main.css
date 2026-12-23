@@ -176,9 +176,9 @@ time {
 }
 
 .emoji {
-    width: 28px;
-    height: 28px;
-    transform: translateY(2px);
+    height: 1lh;
+    width: auto;
+    transform: translateY(6px);
     position: relative;
     z-index: 1;
     object-fit: cover;
