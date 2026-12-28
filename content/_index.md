@@ -5,7 +5,7 @@ title = 'home'
 
 ## hi <img class="emoji" src="https://fluxerusercontent.com/emojis/1586823234878185472.webp">
 
-*(looking for posts? find them [here](/posts/))*
+***(looking for blogposts? they're [right here](/posts/))***
 
 i'm laith; a software developer, game designer, musician, motion graphic artist, 3D modeler, and [OSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)-supporter
 
