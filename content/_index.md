@@ -35,4 +35,4 @@ aside from my real name, i've gone by a couple names on the internet that you ma
 
 
 <center><br>
-<img src="/images/boo-scroll.png" style="height: 256px; width: auto;">
+<img src="/images/boo-scroll.png" style="width: 100%; height: auto;">
