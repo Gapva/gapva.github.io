@@ -1,6 +1,6 @@
 baseURL = 'https://laith.boo'
 locale = 'en-us'
-title = "laith hijazi"
+title = "laith.boo"
 theme = "nojs"
 capitalizeListTitles = false
 
