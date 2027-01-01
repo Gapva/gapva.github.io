@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>tags on laith.boo</title>
+		<link>https://laith.boo/tags/</link>
+		<description>Recent content in tags on laith.boo</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 16:00:00 -0500</lastBuildDate>
+		
+			<atom:link href="https://laith.boo/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>bite-sized</title>
+				<link>https://laith.boo/tags/bite-sized/</link>
+				<pubDate>Tue, 22 Dec 2026 16:00:00 -0500</pubDate>
+				<guid>https://laith.boo/tags/bite-sized/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>
